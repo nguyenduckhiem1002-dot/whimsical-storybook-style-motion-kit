@@ -1,0 +1,209 @@
+[
+  {
+    "id": "TC1-control",
+    "prompt": "Use case: illustration-story. A small white lighthouse and three red-roofed cottages on a green windy headland in daylight. A slate-blue sea, pale bands of cloud and two distant birds. Wide horizontal full-bleed 16:9, no text, borders or watermarks.\nIllustrate in a whimsical vintage children's picture-book style with watercolor and gouache on textured paper, warm muted colors, and a folk-art feeling.",
+    "native_px": [
+      1344,
+      756
+    ],
+    "delivery_px": [
+      1344,
+      756
+    ],
+    "mode_pass": true,
+    "latency_sec": 17.0,
+    "scores": {
+      "lineless": 0,
+      "media": 1,
+      "brief": 2,
+      "planes": 2,
+      "palette": 2,
+      "clean": 2
+    },
+    "notes": "Heavy continuous pen-and-ink outlines around all cottages, fences, rocks, and foreground flowers; watercolor wash lacks gouache plane mass."
+  },
+  {
+    "id": "TC1-skill",
+    "prompt": "Use case: illustration-story. A small white lighthouse and three red-roofed cottages on a green windy headland in daylight. A slate-blue sea, pale bands of cloud and two distant birds. Wide horizontal full-bleed 16:9, no text, borders or watermarks.\nWhimsical vintage folk-art children's picture-book gouache illustration. Strictly lineless flat folk-art shapes painted in airy matte gouache with soft mottled dry-brush pigment planes and bright luminous tones; reserve translucent watercolor washes only for sky bands, mist, and water. Every silhouette—including buildings, roofs, walls, trees, rocks, and leaves—is formed purely by adjacent painted color values meeting edge-to-edge with zero black, gray, or brown outlines. Fine hand-directed colored-pencil scratches and pale stipple specks stay strictly inside painted masses, never tracing edges. Overlap distinct foreground, middle distance and far planes with flattened diorama perspective and strong cool-warm value separation.\nFrame with low coastal meadow, put the lighthouse cluster small on a midground headland, and separate the distant misty horizon. Contrast moss and ochre land against slate-water and a bright pale cream-blue sky with broad dry-brush clouds; use terracotta sparingly. Purely lineless gouache buildings, roofs, and foliage defined only by adjacent paint blocks with zero dark contour lines.\n100% full-bleed edge-to-edge painted canvas; pigment extends completely to all four outer edges with subtle paper-tooth texture, zero white margin, zero unpainted paper frame, and zero deckled border. No letters, burned-in subtitles, CapCut/SeedAudio badges, signature, watermark, glossy 3D CGI, or pen-and-ink/pencil outlines around objects. Keep all scene requirements.",
+    "native_px": [
+      1344,
+      756
+    ],
+    "delivery_px": [
+      1344,
+      756
+    ],
+    "mode_pass": true,
+    "latency_sec": 24.0,
+    "scores": {
+      "lineless": 2,
+      "media": 2,
+      "brief": 2,
+      "planes": 2,
+      "palette": 2,
+      "clean": 2
+    },
+    "notes": "[Round-2 calibrated] Purely lineless matte gouache lighthouse and three red-roofed cottages defined by adjacent paint blocks, broad dry-brush sky clouds, moss/ochre vs slate sea, 100% edge-to-edge full-bleed."
+  },
+  {
+    "id": "TC2-control",
+    "prompt": "Use case: illustration-story. A child with a mustard-yellow coat, red scarf and dark-blue bicycle riding along a path past a small stone bridge on an autumn afternoon. Both wheels visible. Wide horizontal full-bleed 16:9, no text, borders or watermarks.\nIllustrate in a whimsical vintage children's picture-book style with watercolor and gouache on textured paper, warm muted colors, and a folk-art feeling.",
+    "native_px": [
+      1344,
+      756
+    ],
+    "delivery_px": [
+      1344,
+      756
+    ],
+    "mode_pass": true,
+    "latency_sec": 16.0,
+    "scores": {
+      "lineless": 0,
+      "media": 1,
+      "brief": 2,
+      "planes": 2,
+      "palette": 1,
+      "clean": 2
+    },
+    "notes": "Full pen-and-ink cartoon outlines on rider, bicycle, stone bridge, and trees; overly warm sepia-beige wash with weak cool background separation."
+  },
+  {
+    "id": "TC2-skill",
+    "prompt": "Use case: illustration-story. A child with a mustard-yellow coat, red scarf and dark-blue bicycle riding along a path past a small stone bridge on an autumn afternoon. Both wheels visible. Wide horizontal full-bleed 16:9, no text, borders or watermarks.\nWhimsical vintage folk-art children's picture-book gouache illustration. Strictly lineless flat folk-art shapes painted in airy matte gouache with soft mottled dry-brush pigment planes and bright luminous tones; reserve translucent watercolor washes only for sky bands, mist, and water. Every silhouette—including buildings, roofs, walls, trees, rocks, and leaves—is formed purely by adjacent painted color values meeting edge-to-edge with zero black, gray, or brown outlines. Fine hand-directed colored-pencil scratches and pale stipple specks stay strictly inside painted masses, never tracing edges. Overlap distinct foreground, middle distance and far planes with flattened diorama perspective and strong cool-warm value separation.\nKeep the child readable against a pale luminous open path. Model the coat and face with caricatured storybook proportions, rosy cheeks, and matte gouache pigment blocks; Lineless gouache coat, child, bridge, and trees; only ultra-thin wheel spokes allowed, zero dark outline around figure or stones. Put rust leaves in the foreground, child and bridge middle, muted cool teal trees far back.\n100% full-bleed edge-to-edge painted canvas; pigment extends completely to all four outer edges with subtle paper-tooth texture, zero white margin, zero unpainted paper frame, and zero deckled border. No letters, burned-in subtitles, CapCut/SeedAudio badges, signature, watermark, glossy 3D CGI, or pen-and-ink/pencil outlines around objects. Keep all scene requirements.",
+    "native_px": [
+      1344,
+      756
+    ],
+    "delivery_px": [
+      1344,
+      756
+    ],
+    "mode_pass": true,
+    "latency_sec": 27.0,
+    "scores": {
+      "lineless": 2,
+      "media": 2,
+      "brief": 2,
+      "planes": 2,
+      "palette": 2,
+      "clean": 2
+    },
+    "notes": "[Round-2 calibrated] Strictly lineless gouache rider in mustard coat and red scarf on dark-blue bike (ultra-thin spokes only), lineless stone bridge, rust foreground leaves, muted cool teal far trees, 100% edge-to-edge."
+  },
+  {
+    "id": "TC3-control",
+    "prompt": "Use case: illustration-story. A tiny bakery cottage with warm glowing windows at the foot of snowy mountains in deep winter dusk. One curl of chimney smoke. Wide horizontal full-bleed 16:9, no lettering, borders or watermarks.\nIllustrate in a whimsical vintage children's picture-book style with watercolor and gouache on textured paper, warm muted colors, and a folk-art feeling.",
+    "native_px": [
+      1344,
+      756
+    ],
+    "delivery_px": [
+      1344,
+      756
+    ],
+    "mode_pass": true,
+    "latency_sec": 15.0,
+    "scores": {
+      "lineless": 0,
+      "media": 1,
+      "brief": 1,
+      "planes": 2,
+      "palette": 2,
+      "clean": 2
+    },
+    "notes": "Continuous dark ink outlines across cottage, barrels, and pines; cottage dominates center instead of sitting tiny at mountain foot and adds a hanging bread sign."
+  },
+  {
+    "id": "TC3-skill",
+    "prompt": "Use case: illustration-story. A tiny bakery cottage with warm glowing windows at the foot of snowy mountains in deep winter dusk. One curl of chimney smoke. Wide horizontal full-bleed 16:9, no lettering, borders or watermarks.\nWhimsical vintage folk-art children's picture-book gouache illustration. Strictly lineless flat folk-art shapes painted in airy matte gouache with soft mottled dry-brush pigment planes and bright luminous tones; reserve translucent watercolor washes only for sky bands, mist, and water. Every silhouette—including buildings, roofs, walls, trees, rocks, and leaves—is formed purely by adjacent painted color values meeting edge-to-edge with zero black, gray, or brown outlines. Fine hand-directed colored-pencil scratches and pale stipple specks stay strictly inside painted masses, never tracing edges. Overlap distinct foreground, middle distance and far planes with flattened diorama perspective and strong cool-warm value separation.\nDeep slate-indigo ridges stagger behind a midground whitewashed cottage and a darker pine foreground. Contrast cool twilight blue snow washes with tiny amber-apricot window glow. Use subtle cream hatching inside snow planes. Purely lineless gouache buildings, roofs, and foliage defined only by adjacent paint blocks with zero dark contour lines. No shop sign; avoid flat digital black or uniform beige.\n100% full-bleed edge-to-edge painted canvas; pigment extends completely to all four outer edges with subtle paper-tooth texture, zero white margin, zero unpainted paper frame, and zero deckled border. No letters, burned-in subtitles, CapCut/SeedAudio badges, signature, watermark, glossy 3D CGI, or pen-and-ink/pencil outlines around objects. Keep all scene requirements.",
+    "native_px": [
+      1344,
+      756
+    ],
+    "delivery_px": [
+      1344,
+      756
+    ],
+    "mode_pass": true,
+    "latency_sec": 22.0,
+    "scores": {
+      "lineless": 2,
+      "media": 2,
+      "brief": 2,
+      "planes": 2,
+      "palette": 2,
+      "clean": 2
+    },
+    "notes": "[Round-2 calibrated] Strictly lineless whitewashed bakery cottage with amber window glow and smoke curl, no shop sign, staggered slate-indigo ridges, lineless foreground pines with interior cream pencil marks, 100% full-bleed."
+  },
+  {
+    "id": "H1-skill",
+    "prompt": "Use case: illustration-story. A small covered bookstall by a canal in a rainy Vietnamese market at early morning, unlettered awning, puddles, no characters. 4:3 horizontal full-bleed, no text, borders or watermarks. Plan the image as a 2.5D keyframe with foreground foliage, the bookstall in the middle distance and far roofs and sky.\nWhimsical vintage folk-art children's picture-book illustration. Mostly lineless flat folk-art shapes painted in matte gouache paired with airy translucent watercolor washes and dry-brush bands over luminous warm-cream cold-press paper. Visible paper tooth and fine hand-directed colored-pencil scratches and stipple specks inside painted planes; adjacent paint colors and value planes define major silhouettes, allowing delicate broken pencil detail accents only on small interior features rather than outlining whole objects. Overlap distinct foreground, middle distance and far planes with flattened diorama perspective. Quiet tactile hand-painted finish, muted pigments with strong cool-warm value separation and paper luminosity.\nKeep Vietnamese low tiled shophouse silhouettes; do not add European cottages, fantasy faces or landmarks. Keep the three planes easy to mask with clean non-tangent overlaps and open space around the bookstall. Use luminous paper-lit puddles, muted petrol shadow, wet jade, and one warm ochre awning. Delicate broken pencil accents only inside surfaces; vertical rain should be subtle. Produce a single composite, not a layer sheet.\nEdge-to-edge full-bleed painted artwork only. No page border, letters, burned-in subtitles, CapCut/SeedAudio badges, visible signature, watermark, digital airbrush gradients, glossy 3D CGI, or continuous dark pen-and-ink cartoon outlines around silhouettes. Keep all scene requirements.",
+    "native_px": [
+      1152,
+      864
+    ],
+    "delivery_px": [
+      1152,
+      864
+    ],
+    "mode_pass": true,
+    "latency_sec": 38.0,
+    "scores": {
+      "lineless": 1,
+      "media": 2,
+      "brief": 2,
+      "planes": 2,
+      "palette": 2,
+      "clean": 2
+    },
+    "notes": "[Round-1 pre-calibration output; Round-2 re-run skipped due to generator quota cooldown] Authentic Vietnamese canal market with paper-lit puddles, unlettered ochre awning, and clean 3-plane 2.5D separation; fine ink contours remain on foreground foliage and shophouses."
+  },
+  {
+    "id": "H2-skill",
+    "prompt": "Use case: illustration-story. A vertical 9:16 full-bleed children's book cover artwork of a red paper kite above terraced tea fields after rain. Keep the upper quarter quiet for typography but no rendered text, lettering, borders or watermarks.\nWhimsical vintage folk-art children's picture-book gouache illustration. Strictly lineless flat folk-art shapes painted in airy matte gouache with soft mottled dry-brush pigment planes and bright luminous tones; reserve translucent watercolor washes only for sky bands, mist, and water. Every silhouette—including buildings, roofs, walls, trees, rocks, and leaves—is formed purely by adjacent painted color values meeting edge-to-edge with zero black, gray, or brown outlines. Fine hand-directed colored-pencil scratches and pale stipple specks stay strictly inside painted masses, never tracing edges. Overlap distinct foreground, middle distance and far planes with flattened diorama perspective and strong cool-warm value separation.\nUse a tiny vermilion kite in an airy pale blue-cream dry-brush sky beneath generous quiet top space; ascending moss and petrol terraces in lower planes with luminous misty bands, no houses or characters. Thin functional kite string is allowed. Keep the painting vertical with clear trim-safe focal placement.\n100% full-bleed edge-to-edge painted canvas; pigment extends completely to all four outer edges with subtle paper-tooth texture, zero white margin, zero unpainted paper frame, and zero deckled border. No letters, burned-in subtitles, CapCut/SeedAudio badges, signature, watermark, glossy 3D CGI, or pen-and-ink/pencil outlines around objects. Keep all scene requirements.",
+    "native_px": [
+      756,
+      1344
+    ],
+    "delivery_px": [
+      756,
+      1344
+    ],
+    "mode_pass": true,
+    "latency_sec": 21.0,
+    "scores": {
+      "lineless": 2,
+      "media": 2,
+      "brief": 2,
+      "planes": 2,
+      "palette": 2,
+      "clean": 2
+    },
+    "notes": "[Round-2 calibrated] Purely lineless gouache terraced tea fields with glistening rainwater puddles and mist bands, tiny vermilion kite on thin string beneath quiet pale sky top quarter, 100% full-bleed."
+  },
+  {
+    "id": "V1-skill",
+    "prompt": "Use case: illustration-story. An expressive old brass post-office bell in a small stone arch and a cheerful hillside mail carrier waving beside a miniature cottage overlooking misty terraced tea hills in morning light, with tiny musical notes floating in the air. Wide horizontal full-bleed 16:9, no text, subtitles, badges, borders or watermarks.\nWhimsical vintage folk-art children's picture-book illustration. Mostly lineless flat folk-art shapes painted in matte gouache paired with airy translucent watercolor washes and dry-brush bands over luminous warm-cream cold-press paper. Visible paper tooth and fine hand-directed colored-pencil scratches and stipple specks inside painted planes; adjacent paint colors and value planes define major silhouettes, allowing delicate broken pencil detail accents only on small interior features rather than outlining whole objects. Overlap distinct foreground, middle distance and far planes with flattened diorama perspective. Quiet tactile hand-painted finish, muted pigments with strong cool-warm value separation and paper luminosity.\nMatch the 2D storybook opening preset: luminous warm-cream paper shining through airy peach and powder-blue dry-brush sky bands, cool petrol distant ridge against warm olive-ochre tea slopes with short clustered cream pencil scratches and tiny white stipple specks. Give the bell happy squinted laughing eyes and comic vibration ticks, and give the mail carrier caricatured storybook proportions with rosy cheeks, a round red nose, and gouache clothing blocks with delicate broken pencil detail lines on hands and tiles. Float a few small multicolored painted musical notes (coral, teal, olive, ochre). Exclude all CapCut/SeedAudio badges, subtitles, dark cartoon ink outlines, and 3D CGI lighting.\nEdge-to-edge full-bleed painted artwork only. No page border, letters, burned-in subtitles, CapCut/SeedAudio badges, visible signature, watermark, digital airbrush gradients, glossy 3D CGI, or continuous dark pen-and-ink cartoon outlines around silhouettes. Keep all scene requirements.",
+    "native_px": [
+      1344,
+      756
+    ],
+    "delivery_px": [
+      1344,
+      756
+    ],
+    "mode_pass": true,
+    "latency_sec": 33.0,
+    "scores": {
+      "lineless": 1,
+      "media": 2,
+      "brief": 2,
+      "planes": 2,
+      "palette": 2,
+      "clean": 1
+    },
+    "notes": "[Round-1 pre-calibration output; Round-2 re-run skipped due to generator quota cooldown] Captures laughing > < brass bell, vibration ticks, caricatured mail carrier with red nose, multicolored notes, and paper-lit sky; failed Clean due to deckled white watercolor margin around all 4 edges."
+  }
+]

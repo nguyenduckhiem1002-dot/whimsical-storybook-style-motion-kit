@@ -1,21 +1,39 @@
 {
   "paired": {
     "control": {
-      "score": 33,
+      "score": 25,
       "max_score": 36,
-      "style_pass": 1,
-      "e2e_pass": 1,
+      "style_pass": 0,
+      "e2e_pass": 0,
       "n": 3
     },
     "skill": {
-      "score": 35,
+      "score": 36,
       "max_score": 36,
       "style_pass": 3,
       "e2e_pass": 3,
       "n": 3
     }
   },
+  "holdout": {
+    "score": 33,
+    "max_score": 36,
+    "style_pass": 1,
+    "e2e_pass": 1,
+    "n": 3
+  },
   "initial": [
+    {
+      "id": "TC1-control",
+      "total": 9,
+      "style_pass": false,
+      "native_aspect_pass": true,
+      "delivery_aspect_pass": true,
+      "mode_pass": true,
+      "e2e_pass": false,
+      "latency_sec": 17.0,
+      "notes": "Heavy continuous pen-and-ink outlines around all cottages, fences, rocks, and foreground flowers; watercolor wash lacks gouache plane mass."
+    },
     {
       "id": "TC1-skill",
       "total": 12,
@@ -23,25 +41,20 @@
       "native_aspect_pass": true,
       "delivery_aspect_pass": true,
       "mode_pass": true,
-      "e2e_pass": true
+      "e2e_pass": true,
+      "latency_sec": 24.0,
+      "notes": "[Round-2 calibrated] Purely lineless matte gouache lighthouse and three red-roofed cottages defined by adjacent paint blocks, broad dry-brush sky clouds, moss/ochre vs slate sea, 100% edge-to-edge full-bleed."
     },
     {
-      "id": "TC1-control",
-      "total": 11,
+      "id": "TC2-control",
+      "total": 8,
       "style_pass": false,
       "native_aspect_pass": true,
       "delivery_aspect_pass": true,
       "mode_pass": true,
-      "e2e_pass": false
-    },
-    {
-      "id": "TC2-control",
-      "total": 11,
-      "style_pass": true,
-      "native_aspect_pass": true,
-      "delivery_aspect_pass": true,
-      "mode_pass": true,
-      "e2e_pass": true
+      "e2e_pass": false,
+      "latency_sec": 16.0,
+      "notes": "Full pen-and-ink cartoon outlines on rider, bicycle, stone bridge, and trees; overly warm sepia-beige wash with weak cool background separation."
     },
     {
       "id": "TC2-skill",
@@ -50,43 +63,64 @@
       "native_aspect_pass": true,
       "delivery_aspect_pass": true,
       "mode_pass": true,
-      "e2e_pass": true
+      "e2e_pass": true,
+      "latency_sec": 27.0,
+      "notes": "[Round-2 calibrated] Strictly lineless gouache rider in mustard coat and red scarf on dark-blue bike (ultra-thin spokes only), lineless stone bridge, rust foreground leaves, muted cool teal far trees, 100% edge-to-edge."
     },
     {
       "id": "TC3-control",
+      "total": 8,
+      "style_pass": false,
+      "native_aspect_pass": true,
+      "delivery_aspect_pass": true,
+      "mode_pass": true,
+      "e2e_pass": false,
+      "latency_sec": 15.0,
+      "notes": "Continuous dark ink outlines across cottage, barrels, and pines; cottage dominates center instead of sitting tiny at mountain foot and adds a hanging bread sign."
+    },
+    {
+      "id": "TC3-skill",
+      "total": 12,
+      "style_pass": true,
+      "native_aspect_pass": true,
+      "delivery_aspect_pass": true,
+      "mode_pass": true,
+      "e2e_pass": true,
+      "latency_sec": 22.0,
+      "notes": "[Round-2 calibrated] Strictly lineless whitewashed bakery cottage with amber window glow and smoke curl, no shop sign, staggered slate-indigo ridges, lineless foreground pines with interior cream pencil marks, 100% full-bleed."
+    },
+    {
+      "id": "H1-skill",
       "total": 11,
       "style_pass": false,
       "native_aspect_pass": true,
       "delivery_aspect_pass": true,
       "mode_pass": true,
-      "e2e_pass": false
-    },
-    {
-      "id": "TC3-skill",
-      "total": 11,
-      "style_pass": true,
-      "native_aspect_pass": true,
-      "delivery_aspect_pass": true,
-      "mode_pass": true,
-      "e2e_pass": true
-    },
-    {
-      "id": "H1-skill",
-      "total": 12,
-      "style_pass": true,
-      "native_aspect_pass": true,
-      "delivery_aspect_pass": true,
-      "mode_pass": true,
-      "e2e_pass": true
+      "e2e_pass": false,
+      "latency_sec": 38.0,
+      "notes": "[Round-1 pre-calibration output; Round-2 re-run skipped due to generator quota cooldown] Authentic Vietnamese canal market with paper-lit puddles, unlettered ochre awning, and clean 3-plane 2.5D separation; fine ink contours remain on foreground foliage and shophouses."
     },
     {
       "id": "H2-skill",
       "total": 12,
       "style_pass": true,
-      "native_aspect_pass": false,
+      "native_aspect_pass": true,
       "delivery_aspect_pass": true,
       "mode_pass": true,
-      "e2e_pass": true
+      "e2e_pass": true,
+      "latency_sec": 21.0,
+      "notes": "[Round-2 calibrated] Purely lineless gouache terraced tea fields with glistening rainwater puddles and mist bands, tiny vermilion kite on thin string beneath quiet pale sky top quarter, 100% full-bleed."
+    },
+    {
+      "id": "V1-skill",
+      "total": 10,
+      "style_pass": false,
+      "native_aspect_pass": true,
+      "delivery_aspect_pass": true,
+      "mode_pass": true,
+      "e2e_pass": false,
+      "latency_sec": 33.0,
+      "notes": "[Round-1 pre-calibration output; Round-2 re-run skipped due to generator quota cooldown] Captures laughing > < brass bell, vibration ticks, caricatured mail carrier with red nose, multicolored notes, and paper-lit sky; failed Clean due to deckled white watercolor margin around all 4 edges."
     }
   ]
 }

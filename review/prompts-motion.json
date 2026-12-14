@@ -1,5 +1,11 @@
 [
   {
+    "id": "wide-plate",
+    "inputs": "approved wide painting",
+    "alpha": false,
+    "prompt": "Use case: precise-object-edit. Clean background plate for a 2.5D storybook animation. In the supplied image, remove ONLY the entire strip of dark-green foreground tea leaves, branches, and tiny white wildflowers along the bottom ~15% edge of the frame (both left and right sides). Continue the grassy olive-moss tea hillside on the center-right and the misty pale-blue/dark-petrol valley floor on the lower-left seamlessly all the way to the very bottom border, matching the exact matte gouache pigment planes, dry-brush edges, and short light colored-pencil scratches of the hillside above it. Keep the entire upper mountain, mist clouds, sky, terraced green ridges, and hilltop red-roofed cottage with hanging lantern completely unchanged and crisp. Full-bleed 16:9, no foreground leaves, no flowers, no text, no watermark."
+  },
+  {
     "id": "close-plate",
     "inputs": "approved close painting",
     "alpha": false,

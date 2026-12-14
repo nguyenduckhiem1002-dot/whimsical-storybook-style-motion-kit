@@ -69,8 +69,8 @@
     "full_decode_frame_count": 240,
     "cut_after_frame_zero_based": 119,
     "first_close_sec": 5.0,
-    "hard_cut_gray_delta": 51.21,
-    "p95_in_shot_gray_delta": 0.69,
+    "hard_cut_gray_delta": 53.28,
+    "p95_in_shot_gray_delta": 0.67,
     "non_duplicate_adjacent_frames": 239,
     "lantern_swing_degrees": [
       -4.58,
@@ -80,8 +80,8 @@
       "foreground": -56.0,
       "mist": 60.5
     },
-    "hide_foreground_changes_percent": 8.86,
-    "hide_lantern_changes_percent": 7.92,
+    "hide_foreground_changes_percent": 15.65,
+    "hide_lantern_changes_percent": 7.82,
     "edge_smoke_test_timestamps": [
       0,
       0.25,
@@ -92,6 +92,8 @@
       6.65,
       8,
       9.958
-    ]
+    ],
+    "decoded_edge_smoke_test_passed": true,
+    "aspect_distortion_checked": true
   }
 }
