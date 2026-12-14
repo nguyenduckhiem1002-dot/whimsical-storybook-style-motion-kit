@@ -1,0 +1,92 @@
+{
+  "paired": {
+    "control": {
+      "score": 33,
+      "max_score": 36,
+      "style_pass": 1,
+      "e2e_pass": 1,
+      "n": 3
+    },
+    "skill": {
+      "score": 35,
+      "max_score": 36,
+      "style_pass": 3,
+      "e2e_pass": 3,
+      "n": 3
+    }
+  },
+  "initial": [
+    {
+      "id": "TC1-skill",
+      "total": 12,
+      "style_pass": true,
+      "native_aspect_pass": true,
+      "delivery_aspect_pass": true,
+      "mode_pass": true,
+      "e2e_pass": true
+    },
+    {
+      "id": "TC1-control",
+      "total": 11,
+      "style_pass": false,
+      "native_aspect_pass": true,
+      "delivery_aspect_pass": true,
+      "mode_pass": true,
+      "e2e_pass": false
+    },
+    {
+      "id": "TC2-control",
+      "total": 11,
+      "style_pass": true,
+      "native_aspect_pass": true,
+      "delivery_aspect_pass": true,
+      "mode_pass": true,
+      "e2e_pass": true
+    },
+    {
+      "id": "TC2-skill",
+      "total": 12,
+      "style_pass": true,
+      "native_aspect_pass": true,
+      "delivery_aspect_pass": true,
+      "mode_pass": true,
+      "e2e_pass": true
+    },
+    {
+      "id": "TC3-control",
+      "total": 11,
+      "style_pass": false,
+      "native_aspect_pass": true,
+      "delivery_aspect_pass": true,
+      "mode_pass": true,
+      "e2e_pass": false
+    },
+    {
+      "id": "TC3-skill",
+      "total": 11,
+      "style_pass": true,
+      "native_aspect_pass": true,
+      "delivery_aspect_pass": true,
+      "mode_pass": true,
+      "e2e_pass": true
+    },
+    {
+      "id": "H1-skill",
+      "total": 12,
+      "style_pass": true,
+      "native_aspect_pass": true,
+      "delivery_aspect_pass": true,
+      "mode_pass": true,
+      "e2e_pass": true
+    },
+    {
+      "id": "H2-skill",
+      "total": 12,
+      "style_pass": true,
+      "native_aspect_pass": false,
+      "delivery_aspect_pass": true,
+      "mode_pass": true,
+      "e2e_pass": true
+    }
+  ]
+}

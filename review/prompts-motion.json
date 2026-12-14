@@ -1,0 +1,20 @@
+[
+  {
+    "id": "close-plate",
+    "inputs": "approved close painting",
+    "alpha": false,
+    "prompt": "Use case: precise-object-edit. Clean background plate for an animation. In the reference frame, remove the entire large smiling orange hanging lantern, including its orange hanging ring and all orange sides, and completely remove the decorative pale-blue curling wind line to its right. Fill exactly behind them with uninterrupted cream-paper sky and continue the distant blue and moss hill contours naturally. CRITICAL: Keep the short vertical plain brown wooden hanging peg descending from the roof, with its end in the original position about x=38% and y=28% of the total image; the new animated lantern will attach here. Preserve the rest of the picture, framing, colors, dark teal under the red clay eave, yellow wall, red mailbox, leaves and hills. No substitute object at the peg. Native wide 16:9 full-bleed, no letters or watermark. The previous lantern and wind marks must be entirely absent."
+  },
+  {
+    "id": "lantern-alpha",
+    "inputs": "approved close painting",
+    "alpha": true,
+    "prompt": "Use case: background-extraction. Extract only the smiling warm amber lantern from the reference as one production PNG cutout asset, recreating it faithfully at higher scale if needed. Include its entire orange metal hanging ring at the top, curved side supports and base; preserve tiny eyes, small smile, flat matte ochre-to-rust pigment planes, interior pale pencil scratches and slightly irregular dry gouache edges. Exclude the short vertical wooden peg, roof, mailbox, background, wind line and all cast shadow/glow. The area through the ring and the two narrow spaces inside the curved side handles must be genuinely transparent holes. Outside the complete asset must be genuinely transparent (real alpha), with clean edges, no checkerboard drawn into artwork, no white matte, upright centered with a generous clear margin. Portrait composition."
+  },
+  {
+    "id": "foreground-alpha",
+    "inputs": "none",
+    "alpha": true,
+    "prompt": "Use case: illustration-story. Generate a single painted foreground cutout for an original 2.5D short: a low strip of simple overlapping tea leaves and THREE tiny cream wildflowers on two unequal clumps, bigger at left and small at far right, a very shallow low sweeping grass base connecting them. View sideways. Deep petrol, dark olive and muted ochre only. Use flat vintage European storybook gouache shapes, visibly irregular dry-brush edges and short light pencil marks inside selected leaves. Keep silhouettes handmade and simple, not realistic, no glossy highlights or ink tracing. Complete plant silhouettes with ample margin. Genuine transparent alpha everywhere except the plants/grass. Wide horizontal strip, no paper sky, no mountain, no surrounding background, no drop shadow, no white halo, no frame, no text, no fake checkerboard."
+  }
+]

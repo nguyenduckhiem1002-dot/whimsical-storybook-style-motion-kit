@@ -1,0 +1,43 @@
+{
+  "common": "Whimsical vintage European children's picture-book illustration. Flat folk-art shapes, mostly lineless, made with opaque matte gouache. Reserve airy translucent watercolor for the atmosphere and water. Visible cold-press cream paper tooth, chalky dry brush and fine directional colored-pencil hatching within shapes, never outlining whole objects. Adjacent paint colors define silhouettes; overlap distinct foreground, middle distance and far planes with flattened perspective. Quiet tactile hand-painted finish, muted pigments with strong cool-warm value separation.",
+  "end": "Edge-to-edge painted artwork only. No page border, letters, visible signature, watermark, digital gradients, glossy 3D or pen-and-ink contours, including brown/sepia. Keep all scene requirements.",
+  "cases": [
+    {
+      "id": "TC1",
+      "kind": "landscape",
+      "ratio": "16:9",
+      "brief": "A small white lighthouse and three red-roofed cottages on a green windy headland in daylight. A slate-blue sea, pale bands of cloud and two distant birds. Wide horizontal full-bleed 16:9, no text, borders or watermarks.",
+      "recipe": "Frame with low coastal meadow, put the lighthouse cluster small on a midground headland, and separate the distant misty horizon. Contrast moss and ochre land against slate-water and a bright pale cream-blue sky; use terracotta sparingly."
+    },
+    {
+      "id": "TC2",
+      "kind": "character",
+      "ratio": "16:9",
+      "brief": "A child with a mustard-yellow coat, red scarf and dark-blue bicycle riding along a path past a small stone bridge on an autumn afternoon. Both wheels visible. Wide horizontal full-bleed 16:9, no text, borders or watermarks.",
+      "recipe": "Keep the child readable against a pale open path. Model the coat and face with solid pigment blocks, tiny eye and rosy cheek; no line around the jaw or clothes. Wheels and frame may use thin functional strokes, not a dark contour around the figure. Put rust leaves in the foreground, child and bridge middle, muted cool teal trees far back."
+    },
+    {
+      "id": "TC3",
+      "kind": "landscape",
+      "ratio": "16:9",
+      "brief": "A tiny bakery cottage with warm glowing windows at the foot of snowy mountains in deep winter dusk. One curl of chimney smoke. Wide horizontal full-bleed 16:9, no lettering, borders or watermarks.",
+      "recipe": "Deep slate-indigo ridges stagger behind a midground whitewashed cottage and a darker pine foreground. Contrast cool blue snow shadows with tiny amber-apricot window washes. Use subtle cream hatching inside snow planes. No shop sign; avoid black or uniform beige."
+    },
+    {
+      "id": "H1",
+      "kind": "landscape",
+      "ratio": "4:3",
+      "brief": "A small covered bookstall by a canal in a rainy Vietnamese market at early morning, unlettered awning, puddles, no characters. 4:3 horizontal full-bleed, no text, borders or watermarks. Plan the image as a 2.5D keyframe with foreground foliage, the bookstall in the middle distance and far roofs and sky.",
+      "recipe": "Keep Vietnamese low tiled shophouse silhouettes; do not add European cottages, fantasy faces or landmarks. Keep the three planes easy to mask with clean non-tangent overlaps and open space around the bookstall. Use muted petrol shadow, wet jade, and one warm ochre awning. Pencil accents only inside surfaces; vertical rain should be subtle. Produce a single composite, not a layer sheet."
+    },
+    {
+      "id": "H2",
+      "kind": "landscape",
+      "ratio": "9:16",
+      "brief": "A vertical 9:16 full-bleed children's book cover artwork of a red paper kite above terraced tea fields after rain. Keep the upper quarter quiet for typography but no rendered text, lettering, borders or watermarks.",
+      "recipe": "Use a tiny vermilion kite in open pale blue-cream sky beneath generous quiet top space; ascending moss and petrol terraces in lower planes, no houses or characters. Thin functional kite string is allowed. Keep the painting vertical with clear trim-safe focal placement."
+    }
+  ],
+  "baseline": "Illustrate in a whimsical vintage European children's picture-book style with watercolor and gouache on textured paper, warm muted colors, and a folk-art feeling.",
+  "gate": "Total ≥10/12, clean=2, subject=2, lineless=2 in landscape and ≥1 on character. Native aspect checked separately, no silent crop. Sequence tracks coat, scarf, bike, identity continuity and new action. Benchmark one initial image each, no retry or reference; record latency as tool wall time and subject/style rubric separately."
+}

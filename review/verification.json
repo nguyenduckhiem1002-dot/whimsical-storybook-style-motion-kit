@@ -1,0 +1,97 @@
+{
+  "media": {
+    "duration_sec": 10,
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "frames": 240,
+    "codec": "H.264",
+    "audio": false
+  },
+  "layers": {
+    "W01-thung-lung.jpg": {
+      "pixels": [
+        1672,
+        941
+      ],
+      "alpha_min_max": null
+    },
+    "W02-suong.png": {
+      "pixels": [
+        680,
+        158
+      ],
+      "alpha_min_max": [
+        0,
+        55
+      ]
+    },
+    "W03-la-tien-canh.png": {
+      "pixels": [
+        1440,
+        431
+      ],
+      "alpha_min_max": [
+        0,
+        255
+      ]
+    },
+    "C01-nen-khong-den.jpg": {
+      "pixels": [
+        1672,
+        941
+      ],
+      "alpha_min_max": null
+    },
+    "C02-den-long.png": {
+      "pixels": [
+        606,
+        930
+      ],
+      "alpha_min_max": [
+        0,
+        255
+      ],
+      "apertures_verified": true
+    },
+    "C03-net-gio.png": {
+      "pixels": [
+        180,
+        100
+      ],
+      "alpha_min_max": [
+        0,
+        169
+      ]
+    }
+  },
+  "checks": {
+    "full_decode_frame_count": 240,
+    "cut_after_frame_zero_based": 119,
+    "first_close_sec": 5.0,
+    "hard_cut_gray_delta": 51.21,
+    "p95_in_shot_gray_delta": 0.69,
+    "non_duplicate_adjacent_frames": 239,
+    "lantern_swing_degrees": [
+      -4.58,
+      5.04
+    ],
+    "pretimed_layer_drift_px": {
+      "foreground": -56.0,
+      "mist": 60.5
+    },
+    "hide_foreground_changes_percent": 8.86,
+    "hide_lantern_changes_percent": 7.92,
+    "edge_smoke_test_timestamps": [
+      0,
+      0.25,
+      2.5,
+      4.958,
+      5,
+      5.8,
+      6.65,
+      8,
+      9.958
+    ]
+  }
+}
