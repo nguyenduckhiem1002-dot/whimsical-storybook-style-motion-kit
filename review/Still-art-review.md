@@ -1,6 +1,8 @@
 # Review art direction · Video reference preset
 
-**Duyệt cho ảnh tĩnh: 9/10 cảnh rộng sau sửa, 9/10 cảnh cận.** Tốn tự chấm sau khi quan sát đầu [video tham chiếu](https://www.facebook.com/share/v/1EAUxU14Dn/?mibextid=wwXIfr) ở khoảng 0:03, 0:06 và 0:09. Đây không phải review độc lập từ subagent 6.3 Ultra.
+**Duyệt cho ảnh tĩnh: 9/10 cảnh rộng sau sửa, 9/10 cảnh cận.** Tốn tự chấm sau khi quan sát đầu [video tham chiếu](https://www.facebook.com/share/v/1EAUxU14Dn/) ở khoảng 0:03, 0:06 và 0:09. Đây không phải review độc lập từ subagent 6.3 Ultra.
+
+> **Cập nhật bộ benchmark 9 ca chuẩn hóa:** Xem kết quả đối chứng A/B và holdout tái lập được tại [Eval-report.md](Eval-report.md) ([General-still-metrics.json](General-still-metrics.json)).
 
 ## Phương pháp
 Sinh bằng cùng một công cụ ImageGen, diễn đạt đặc điểm clip bằng chữ, không đưa khung video vào tool. Giữ cùng đề cho A và B. C kiểm thử cú máy cận, không có đối chứng riêng. D là một lượt sửa có chủ đích cho B, không thay thế điểm lần đầu. Chấm bằng ảnh, không lấy lại 35/36 của test tổng quát. Mỗi tiêu chí 0–2. Ngưỡng phát hành cho từng ảnh: ≥8/10, Sạch/đúng đề =2 và Bố cục/Nét tay ≥1; 16:9 sai số tối đa 1%. Bài chấm chỉ xét **ảnh tĩnh**.

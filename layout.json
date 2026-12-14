@@ -3,8 +3,8 @@
   "wide":{
     "layers":["W01-thung-lung.jpg","W02-suong.png","W03-la-tien-canh.png"],
     "camera_from":[1.055,9.0,-2.0], "camera_to":[1.085,-13.0,3.0],
-    "mist_xywh":[183,305,754,146],"mist_dx":61,
-    "plant_xywh":[-55,482,1450,269],"plant_dx":-56
+    "mist_xywh":[183,305,754,146],"mist_dx":61,"mist_zoom_power":1.15,
+    "plant_xywh":[-55,323,1450,434],"plant_dx":-56,"plant_zoom_power":1.8
   },
   "close":{
     "layers":["C01-nen-khong-den.jpg","C02-den-long.png","C03-net-gio.png"],
